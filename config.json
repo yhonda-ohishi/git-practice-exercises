@@ -3,7 +3,6 @@
     "environment": "development",
     "debug": true,
     "features": {
-        "userManagement": true,
-        "logging": true
+        "userManagement": true
     }
 }

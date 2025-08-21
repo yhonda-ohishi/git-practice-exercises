@@ -4,7 +4,7 @@ function feature1() {
 }
 
 function feature2() {
-    console.log('機能2: ユーザー管理機能');
+    console.log('機能2: ユーザー管理機能 - 開発版');
 }
 
 function feature3() {
