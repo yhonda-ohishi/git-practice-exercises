@@ -1,0 +1,9 @@
+{
+    "version": "1.1.0",
+    "environment": "development",
+    "debug": true,
+    "features": {
+        "userManagement": true,
+        "logging": true
+    }
+}
